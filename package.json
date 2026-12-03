@@ -1,0 +1,8 @@
+{
+  "name": "bimzz-pay",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Server Up Role BIMZZ Tools (QRIS via BuatQris + Firebase Admin)",
+  "engines": { "node": ">=18" },
+  "dependencies": { "firebase-admin": "^12.7.0" }
+}
